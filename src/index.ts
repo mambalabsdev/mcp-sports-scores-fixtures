@@ -214,7 +214,7 @@ server.registerTool(
       "Give leagues (such as nba, nfl, premier league, ufc) and a date or date range. Returns one row per game with teams, home and away, status, score, period scores, winner, start time, and venue. Filter by team or status. Refused reads and summary rows are free. Pay per event on Apify.",
     annotations: {
       title: "Get sports scores and fixtures",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
