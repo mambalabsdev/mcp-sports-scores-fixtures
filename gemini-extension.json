@@ -1,0 +1,25 @@
+{
+  "name": "mcp-sports-scores-fixtures",
+  "version": "1.0.4",
+  "description": "MCP server for Sports Scores and Fixtures. Scores, live status, and fixtures by date for NBA, NFL, NHL, MLB, soccer, and UFC. Runs on Apify.",
+  "mcpServers": {
+    "mcp-sports-scores-fixtures": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-sports-scores-fixtures"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
