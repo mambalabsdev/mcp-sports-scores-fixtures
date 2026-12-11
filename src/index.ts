@@ -226,6 +226,8 @@ server.registerTool(
       statuses: z.array(z.string()).optional().describe("scheduled, live, final, postponed, canceled, suspended, delayed, other, or the shortcuts finished and upcoming. Empty means all."),
       teams: z.array(z.string()).optional().describe("Keep games where a team or fighter name or abbreviation holds one of these words, such as celtics or BOS."),
       max_games: z.number().optional().describe("Stop after this many game rows. Default 500."),
+      state_key: z.string().optional().describe("Optional. Names the game history, for example nba-live. With it, each game row adds changed_since_last_run and previous_score."),
+      only_changed: z.boolean().optional().describe("true with a state_key returns only new or changed games; unchanged games are skipped and not charged. Default false."),
       max_charge_usd: z.string().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

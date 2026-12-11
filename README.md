@@ -84,6 +84,8 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `statuses` | array | no | scheduled, live, final, postponed, canceled, suspended, delayed, other, or the shortcuts finished and upcoming. Empty means all. |
 | `teams` | array | no | Keep games where a team or fighter name or abbreviation holds one of these words, such as celtics or BOS. |
 | `max_games` | number | no | Stop after this many game rows. Default 500. |
+| `state_key` | string | no | Optional. Names the game history, for example nba-live. With it, each game row adds changed_since_last_run and previous_score. |
+| `only_changed` | boolean | no | true with a state_key returns only new or changed games; unchanged games are skipped and not charged. Default false. |
 | `max_charge_usd` | string | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
