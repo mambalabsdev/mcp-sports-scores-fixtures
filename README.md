@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Sports Scores and Fixtures actor on Apify. Scores, live status, and fixtures by date across leagues.
 
+![Sports Scores and Fixtures output sample](docs/screenshots/sports-scores-fixtures.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
